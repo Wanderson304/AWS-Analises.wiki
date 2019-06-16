@@ -1,0 +1,1 @@
+Execute e dimensione facilmente o Apache Spark, o Hadoop, o HBase, o Presto, o Hive e outros Big Data Frameworks
