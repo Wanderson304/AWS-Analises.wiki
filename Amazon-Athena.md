@@ -1,0 +1,1 @@
+Comece a consultar dados instantaneamente. Obtenha resultados em segundos. Pague somente pelas consultas executadas.
