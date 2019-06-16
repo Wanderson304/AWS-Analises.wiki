@@ -1,0 +1,1 @@
+Colete, processe e analise facilmente streams de vídeo e dados em tempo real
