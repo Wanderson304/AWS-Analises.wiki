@@ -1,7 +1,7 @@
 
 Big data na AWS
 
-O portfólio de serviços mais abrangente, seguro, escalável e econômico para criar data lakes e soluções analíticas.
+A plataforma de Analises da AWS possuem o portfólio de serviços mais abrangente, seguro, escalável e econômico para criar data lakes e soluções analíticas.
 
 [casos de uso dos serviços de Analises da AWS](https://aws.amazon.com/pt/big-data/use-cases/) <br>
 Com a AWS, você pode criar praticamente qualquer aplicação de big data. Estes são apenas alguns exemplos de como as empresas estão fomentando valor por meio do big data na AWS
