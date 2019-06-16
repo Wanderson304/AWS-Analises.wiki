@@ -1,0 +1,1 @@
+Elasticsearch Service totalmente gerenciado, escalável e confiável
