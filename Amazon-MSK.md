@@ -1,0 +1,1 @@
+Serviço do Apache Kafka totalmente gerenciado, altamente disponível e seguro.
